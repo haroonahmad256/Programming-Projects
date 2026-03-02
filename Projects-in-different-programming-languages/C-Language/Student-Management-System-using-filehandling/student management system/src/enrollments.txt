@@ -1,0 +1,5 @@
+studentid courseid
+pppp pf102
+new FE112
+Paki FE543
+eedw PF102
